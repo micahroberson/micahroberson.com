@@ -32,10 +32,10 @@ export default function Home() {
         </button>
       )}
       <Head>
-        <title>Micah Roberson – Engineering Manager</title>
+        <title>Micah Roberson – Software Engineer</title>
         <meta
           property="og:title"
-          content="Micah Roberson – Engineering Manager"
+          content="Micah Roberson – Software Engineer"
         />
         <meta charSet="utf-8" />
         <link rel="shortcut icon" type="image/png" href="/static/favicon.png" />
@@ -46,11 +46,11 @@ export default function Home() {
         <meta name="author" content="Micah Roberson" />
         <meta
           name="description"
-          content="A hands-on engineering manager in San Francisco, building AI-powered products and leading teams to deliver exceptional user experiences."
+          content="A software engineer in San Francisco, building Agent Studio at Sierra."
         />
         <meta
           property="og:description"
-          content="A hands-on engineering manager in San Francisco, building AI-powered products and leading teams to deliver exceptional user experiences."
+          content="A software engineer in San Francisco, building Agent Studio at Sierra."
         />
         <link rel="canonical" href="https://micahroberson.com" />
         <meta property="og:url" content="https://micahroberson.com" />
@@ -58,7 +58,7 @@ export default function Home() {
       <section className="section">
         <h1 className="h1">Micah Roberson</h1>
         <h2 className="h2">
-        A hands-on engineering manager in San Francisco, building AI-powered products and leading teams to deliver exceptional user experiences.
+        A software engineer in San Francisco, building Agent Studio at Sierra.
         </h2>
         <ul className="links">
           <li>
@@ -79,51 +79,57 @@ export default function Home() {
       <section className="section">
         <h3 className="h3">About</h3>
         <p>
-          I'm a hands-on engineering manager who loves getting into the weeds.
-          I stay deeply technical and lead teams building AI-powered products
-          at Airtable, with a strong focus on user experience.
+          I'm a software engineer at Sierra on Agent Studio, the platform for
+          building, operating, and improving AI agents. I love getting into the
+          weeds and care deeply about the craft of building great products.
         </p>
         <p>
-          My approach combines product thinking with technical expertise—I
-          believe the best engineering leaders understand their craft
-          intimately. Having worked at both large companies and early-stage
-          startups, I bring the perspective to build great teams while staying
-          connected to the work itself.
+          Before Sierra, I led teams building AI-powered products at Airtable
+          as an engineering manager. Having worked at both large companies and
+          early-stage startups, as both an engineer and a manager, I bring
+          product thinking and technical depth to everything I build.
         </p>
       </section>
       <section className="section">
         <h3 className="h3">Work Experience</h3>
         <ol className="workList">
-        <li className="workListItem">
+          <li className="workListItem">
+            <span className="workRowCompanyName">Sierra&nbsp;&nbsp;</span>
+            <span className="workRowTitle">
+              /&nbsp;&nbsp;Software Engineer
+            </span>
+            <span className="workRowDate">May 2026 - Present</span>
+          </li>
+          <li className="workListItem">
             <span className="workRowCompanyName">Airtable&nbsp;&nbsp;</span>
             <span className="workRowTitle">
               /&nbsp;&nbsp;Engineering Manager
             </span>
-            <span className="workRowDate">Aug 2021 - Present</span>
+            <span className="workRowDate">Aug 2021 - May 2026</span>
           </li>
           <li className="workListItem">
             <span className="workRowCompanyName">Dropbox&nbsp;&nbsp;</span>
             <span className="workRowTitle">
-              /&nbsp;&nbsp;Software Engineer &amp; Tech Lead
+              /&nbsp;&nbsp;Software Engineer
             </span>
             <span className="workRowDate">Mar 2017 - Aug 2021</span>
           </li>
           <li className="workListItem">
             <span className="workRowCompanyName">Delectable&nbsp;&nbsp;</span>
-            <span className="workRowTitle">/&nbsp;&nbsp;Software Engineer &amp; Tech Lead</span>
+            <span className="workRowTitle">/&nbsp;&nbsp;Software Engineer</span>
             <span className="workRowDate">Jan 2015 - Mar 2017</span>
           </li>
           <li className="workListItem">
             <span className="workRowCompanyName">
               RAD Development&nbsp;&nbsp;
             </span>
-            <span className="workRowTitle">/&nbsp;&nbsp;Co-Founder & CTO</span>
+            <span className="workRowTitle">/&nbsp;&nbsp;Co-Founder</span>
             <span className="workRowDate">May 2012 - Jan 2015</span>
           </li>
           <li className="workListItem">
             <span className="workRowCompanyName">Arkad&nbsp;&nbsp;</span>
             <span className="workRowTitle">
-              /&nbsp;&nbsp;Co-Founder & Lead Engineer
+              /&nbsp;&nbsp;Co-Founder
             </span>
             <span className="workRowDate">April 2012 - May 2013</span>
           </li>
@@ -138,7 +144,7 @@ export default function Home() {
         <section className="section">
           <div className="footerTitle">
             <span>Micah Roberson</span>
-            <span className="title">Engineering Manager</span>
+            <span className="title">Software Engineer</span>
           </div>
           <ul className="links">
             <li>
