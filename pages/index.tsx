@@ -418,6 +418,7 @@ export default function Home() {
 
           .workRowDate {
             float: left;
+            clear: left;
           }
         }
       `}</style>
